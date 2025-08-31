@@ -1,0 +1,38 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="Apoderado" directorySegmentName="seg_0" id="BB6F86A6-3713-689D-8341-7911DF073052">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Relacion" id="C2C090F4-E379-669B-744D-CF0AE4F4E36A">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RUT" id="C6821E19-8E80-3A09-8BB5-08FAB227CB5B">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="fk_apoderado_persona" id="12882206-E807-972C-896C-B5D8B441873C">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Apoderado_PK" id="997F295B-82E6-82D5-476E-4CAAA7889583">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

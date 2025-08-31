@@ -1,0 +1,41 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="Persona" directorySegmentName="seg_0" id="07D96B99-78C7-15D6-AC4C-EC2127C7F450">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Edad" id="388A5873-8A2A-A7E4-B311-50C689A136A3">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Telefono" id="4071775A-49E3-60E9-6B83-3467BB5020CB">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RUT" id="5B9CED74-700B-25CB-13CB-900E457C7D9A">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nombre" id="88106D9C-39D0-2416-217C-DC2D254C1A63">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Persona_PK" id="C401C2BF-8547-0F05-67F0-E952C40D5061">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CE2F59B6-BC16-AF03-DC19-5D7F23F696A2" containerWithKeyObject="2AB9D6EE-C0B2-C882-1AFD-998FB6E1B6CD" localFKIndex="15217DC4-69AD-A892-6C91-23CF8279254F" name="fk_residente_habitacion">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>4C86FA88-6B68-3C82-8F46-9C5FB8509ABC</importedID>
+<referredTableLongName>Habitacion</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4650AF03-9AEF-1578-1F1D-E2797F462394</referredTableID>
+<keyObject>5AFC62E1-6FFB-3FE8-DB67-5BD47646BDD4</keyObject>
+<referredKeyID>5AFC62E1-6FFB-3FE8-DB67-5BD47646BDD4</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_Habitacion</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

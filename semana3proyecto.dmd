@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="semana3proyecto" id="12A8ACFF-38BE-6F3C-707D-88C6A7D23F69" version="3.5">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:29:04 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>12A8ACFF-38BE-6F3C-707D-88C6A7D23F69</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="09E57613-826B-B5A7-51A4-8CC367F16E24">
+<designStoragePath>C:\VivirMejorResidencias</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="40FA3B3E-EC58-029B-C6CB-4F9C823369FB" name="Residente_Temporal">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>CFEFE4AF-A45B-AEC0-16F9-6F26627F33E9</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RUT" id="3AA731AE-5DA0-F05D-B6E1-319D1E02FCCD">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>CFD024E3-CB70-9F45-69E5-9F4292DF4EC3</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>AC3EF9BD-8917-7742-64CD-3C1A1900C35C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="68FD8A57-CF4E-96A6-A150-4094BF60CB75" referredColumn="C74E29BC-1C54-D56F-D327-6D9E540E8546"/>
+</associations>
+</Column>
+<Column name="Dias_previstos" id="008E862F-CBE9-3BB9-2B09-FB05B48E14A3">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>81617926-5574-1F43-39EB-9D0C4A9209A7</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>54C154F9-025F-7AB9-9C3E-3A9FD2BF47B4</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="714F4A3E-4127-D050-73C9-8930630EC41A" name="Residente_Temporal_PK">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>AC07D09C-8724-C68B-3C9F-EE31550B4168</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3AA731AE-5DA0-F05D-B6E1-319D1E02FCCD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="61460C55-7A6A-AA53-03CB-22ABA91557D1" name="fk_temp_residente">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3AA731AE-5DA0-F05D-B6E1-319D1E02FCCD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

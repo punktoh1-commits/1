@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EF2BC32D-D971-1E99-D54C-4BBF99732E2B" name="Personal">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>00F10C81-05B3-2726-FE93-D0073D9F5AFC</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RUT" id="D33CD124-FDC6-4B30-DB79-817D0090A9B6">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>6D0C1E07-2C7E-D3EE-7B67-873DBA5F3386</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>AC3EF9BD-8917-7742-64CD-3C1A1900C35C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="23F07432-8CB7-EB31-37A7-F9350D1B3282" referredColumn="5B9CED74-700B-25CB-13CB-900E457C7D9A"/>
+</associations>
+</Column>
+<Column name="Fecha_ingreso" id="58267AF1-7E0A-E0FD-6E4C-8568D382CD1B">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>79288031-4D95-9782-D7D9-1422EC38C80F</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>20DBE53E-078C-A093-92E0-202FC2D16E57</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_Residencia" id="1F16FE6B-C206-1DED-7D44-4E843E11485F">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>A72DD6C3-3B50-C19C-DA29-069672F63E53</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>C2966F38-E471-1303-1FB5-ECCB02EC45AB</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E1049C37-DF74-025E-C9FB-CF3699A5538F" referredColumn="A7B22062-EE04-7ACC-C190-766F29AB8D86"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="09398CB0-ECB8-4809-A717-28643335E3D9" name="Personal_PK">
+<sourceDDLFile>VivirMejorResidencias.sql</sourceDDLFile>
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<importedID>2DC1545A-41E8-47DE-D2B9-DAB9FEF7DAC9</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D33CD124-FDC6-4B30-DB79-817D0090A9B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6C0F9EAF-1A18-80C5-9250-F507667B49E4" name="fk_personal_persona">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D33CD124-FDC6-4B30-DB79-817D0090A9B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="611A73B0-5A39-FD01-732F-58A3E0CCEF01" name="fk_personal_residencia">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:31:02 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1F16FE6B-C206-1DED-7D44-4E843E11485F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

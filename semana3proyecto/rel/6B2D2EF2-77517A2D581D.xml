@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="6B2D2EF2-EDDB-508B-B651-77517A2D581D" mainViewID="DA7C374B-AAFB-551E-1D8F-9011A77A5A8C">
+<createdBy>basti</createdBy>
+<createdTime>2025-08-29 00:29:04 UTC</createdTime>
+<ownerDesignName>semana3proyecto</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>3FD120B5-9F4E-6278-D5E2-746D192C8319</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>VivirMejorResidencias.sql</fileName>
+<pathName>C:\Users\basti\Downloads</pathName>
+<dbType>11</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>
